@@ -1,0 +1,43 @@
+news_sources:
+  bbc:
+    url: "https://www.bbc.com/news"
+    headline_selector: "h3.gs-c-promo-heading__title"
+    link_selector: "a.gs-c-promo-heading"
+    link_prefix: "https://www.bbc.com"
+  cnn:
+    url: "https://edition.cnn.com/world"
+    headline_selector: "span.container__headline-text"
+    link_selector: "a.container__link"
+    link_prefix: "https://edition.cnn.com"
+  reuters:
+    url: "https://www.reuters.com/world"
+    headline_selector: "h2.story-title, h3.story-title, h3.story-card__headline__text"
+    link_selector: "a.story-title, a.story-card__headline__link"
+    link_prefix: "https://www.reuters.com"
+database:
+  uri: "sqlite:///news.db"
+email:
+  enabled: false
+  smtp_server: "smtp.example.com"
+  smtp_port: 465
+  smtp_user: "your@email.com"
+  smtp_password: "password"
+  to_email: "recipient@email.com"
+push:
+  enabled: false
+  api_key: "your_pushbullet_api_key"
+scheduler:
+  enabled: true
+  interval_minutes: 60
+proxies:
+  enabled: false
+  list: []
+user_agents:
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64)..."
+  - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)..."
+logging:
+  file: "logs/app.log"
+  level: "INFO"
+nlp:
+  summarize: true
+  classify: true
