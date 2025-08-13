@@ -26,13 +26,6 @@ This project empowers you to collect, analyze, and interact with the latest head
 
 ---
 
-## 🖥️ Screenshots
-
-![Web Dashboard Preview](assets/web_dashboard.png)
-![Desktop GUI Preview](assets/desktop_gui.png)
-
----
-
 ## 🚦 Quickstart
 
 ### 1. 🛠️ Installation
